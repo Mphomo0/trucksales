@@ -70,6 +70,22 @@ export function isDemoMode(env: Env = process.env): boolean {
   return env.VERCEL_ENV === 'preview' && env.BLACK_FRIDAY_PREVIEW === '1'
 }
 
+/**
+ * The campaign tag to show for a special. A record can keep its
+ * `black-friday` tag after the window ends (the owner may extend a deal), so
+ * the label only applies inside the window; outside it the deal is just a
+ * normal special. Anything that decides whether to show the "Black November"
+ * label should go through this.
+ */
+export function liveCampaign(
+  campaign: string | null | undefined,
+  now: Date = new Date(),
+  env: Env = process.env,
+): string | null {
+  if (campaign !== BLACK_FRIDAY.campaign) return null
+  return isBlackFridayWindow(now) || isDemoMode(env) ? campaign : null
+}
+
 /** Stable non-negative string hash (djb2). */
 function hashId(id: string): number {
   let h = 5381

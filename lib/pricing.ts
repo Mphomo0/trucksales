@@ -1,4 +1,5 @@
 import { isSpecialActive } from './specials'
+import { liveCampaign } from './black-friday'
 
 export interface PriceInfo {
   currentPrice: number
@@ -25,7 +26,7 @@ export function getCurrentPrice(
       originalPrice: price,
       isSpecial: true,
       savings: price - specialPrice,
-      campaign,
+      campaign: liveCampaign(campaign, now),
     }
   }
 

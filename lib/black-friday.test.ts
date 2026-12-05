@@ -13,6 +13,7 @@ import {
   isBlackFridayWindow,
   isDemoDealId,
   isDemoMode,
+  liveCampaign,
   pickFeatured,
   reviveRows,
   settleDeals,
@@ -465,5 +466,32 @@ describe('shouldQueryLayoutDeals', () => {
 
   it('is false in production with the flag outside the window', () => {
     expect(shouldQueryLayoutDeals(new Date('2026-10-28T08:00:00Z'), production)).toBe(false)
+  })
+})
+
+describe('liveCampaign', () => {
+  const noEnv = {} as NodeJS.ProcessEnv
+
+  it('keeps the tag inside the window', () => {
+    expect(liveCampaign('black-friday', IN_WINDOW, noEnv)).toBe('black-friday')
+  })
+
+  it('drops the tag after the window, so extended deals read as plain specials', () => {
+    expect(liveCampaign('black-friday', new Date('2026-12-05T10:00:00Z'), noEnv)).toBeNull()
+  })
+
+  it('drops the tag before the window', () => {
+    expect(liveCampaign('black-friday', new Date('2026-10-20T10:00:00Z'), noEnv)).toBeNull()
+  })
+
+  it('keeps the tag in preview demo mode regardless of date', () => {
+    const demoEnv = { VERCEL_ENV: 'preview', BLACK_FRIDAY_PREVIEW: '1' } as unknown as NodeJS.ProcessEnv
+    expect(liveCampaign('black-friday', new Date('2026-12-05T10:00:00Z'), demoEnv)).toBe('black-friday')
+  })
+
+  it('ignores untagged and unknown campaigns', () => {
+    expect(liveCampaign(null, IN_WINDOW, noEnv)).toBeNull()
+    expect(liveCampaign(undefined, IN_WINDOW, noEnv)).toBeNull()
+    expect(liveCampaign('summer', IN_WINDOW, noEnv)).toBeNull()
   })
 })
