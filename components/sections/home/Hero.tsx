@@ -18,7 +18,7 @@ import Link from 'next/link'
 
   return (
     <section
-      className="relative text-white overflow-hidden md:h-175 h-125"
+      className="relative flex items-center text-white overflow-hidden min-h-125 md:min-h-175"
       aria-label="Hero section with promotional message"
     >
       {/* Plain <img> with a 1280w variant for phones and tablets (~45KB vs ~84KB).
@@ -39,13 +39,13 @@ import Link from 'next/link'
       {/* Gradient overlay */}
       <div className="absolute inset-0 bg-linear-to-r from-amber-600 to-yellow-600 opacity-60" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 w-full flex items-center justify-center">
         <div className="text-center">
-          <h1 className="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold mb-4 md:mb-6 leading-tight">
             Used Trucks for Sale in Gauteng
           </h1>
 
-          <p className="text-xl md:text-2xl mb-8 text-blue-100 max-w-2xl mx-auto">
+          <p className="text-base sm:text-xl md:text-2xl mb-6 md:mb-8 text-blue-100 max-w-2xl mx-auto">
             A-Z Truck Sales supplies quality used rigid trucks, commercial
             vehicles and truck spares from our Alberton and Boksburg branches.
             We help businesses, fleet owners, contractors, logistics companies
