@@ -42,64 +42,64 @@ import Link from 'next/link'
         {/* Useful Links */}
         <div>
           <h3 className="text-white font-semibold mb-4">Quick Links</h3>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-0.5 text-sm">
             <li>
-              <Link prefetch={false} href="/" className="hover:underline">
+              <Link prefetch={false} href="/" className="block py-1.5 hover:underline">
                 Home
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/inventory" className="hover:underline">
+              <Link prefetch={false} href="/inventory" className="block py-1.5 hover:underline">
                 Truck Inventory
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/spares" className="hover:underline">
+              <Link prefetch={false} href="/spares" className="block py-1.5 hover:underline">
                 Truck Spares
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/specials" className="hover:underline">
+              <Link prefetch={false} href="/specials" className="block py-1.5 hover:underline">
                 Specials
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/sell-your-truck" className="hover:underline">
+              <Link prefetch={false} href="/sell-your-truck" className="block py-1.5 hover:underline">
                 Sell Your Truck
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/brands" className="hover:underline">
+              <Link prefetch={false} href="/brands" className="block py-1.5 hover:underline">
                 Brands
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/tonnage" className="hover:underline">
+              <Link prefetch={false} href="/tonnage" className="block py-1.5 hover:underline">
                 Trucks by Tonnage
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/body-types" className="hover:underline">
+              <Link prefetch={false} href="/body-types" className="block py-1.5 hover:underline">
                 Trucks by Body Type
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/guides" className="hover:underline">
+              <Link prefetch={false} href="/guides" className="block py-1.5 hover:underline">
                 Guides
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/about" className="hover:underline">
+              <Link prefetch={false} href="/about" className="block py-1.5 hover:underline">
                 About Us
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/locations" className="hover:underline">
+              <Link prefetch={false} href="/locations" className="block py-1.5 hover:underline">
                 Branches
               </Link>
             </li>
             <li>
-              <Link prefetch={false} href="/contact" className="hover:underline">
+              <Link prefetch={false} href="/contact" className="block py-1.5 hover:underline">
                 Contact Us
               </Link>
             </li>
@@ -114,9 +114,9 @@ import Link from 'next/link'
             <br />
             Alberton North, 1449
             <br />
-            <a href="tel:+27119026071" className="hover:underline">Phone: 011 902 6071</a>
+            <a href="tel:+27119026071" className="inline-block py-1 hover:underline">Phone: 011 902 6071</a>
             <br />
-            <a href="mailto:aztrucksales@mweb.co.za" className="hover:underline">aztrucksales@mweb.co.za</a>
+            <a href="mailto:aztrucksales@mweb.co.za" className="inline-block py-1 hover:underline">aztrucksales@mweb.co.za</a>
           </address>
         </div>
 
@@ -128,20 +128,20 @@ import Link from 'next/link'
             <br />
             Boksburg, 1451
             <br />
-            <a href="tel:+27832345377" className="hover:underline">Phone: 083 234 5377</a>
+            <a href="tel:+27832345377" className="inline-block py-1 hover:underline">Phone: 083 234 5377</a>
             <br />
-            <a href="mailto:aztruckboks@gmail.com" className="hover:underline">aztruckboks@gmail.com</a>
+            <a href="mailto:aztruckboks@gmail.com" className="inline-block py-1 hover:underline">aztruckboks@gmail.com</a>
           </address>
         </div>
       </div>
 
       <div className="mt-12 text-center text-xs text-white">
         &copy; {new Date().getFullYear()} A-Z Truck Sales. All rights reserved.{' '}
-        <Link prefetch={false} href="/privacy-policy" className="underline">
+        <Link prefetch={false} href="/privacy-policy" className="inline-block py-2 underline">
           Privacy Policy
         </Link>
         {' | '}
-        <Link prefetch={false} href="/terms" className="underline">
+        <Link prefetch={false} href="/terms" className="inline-block py-2 underline">
           Terms of Use
         </Link>
         . Designed by{' '}
