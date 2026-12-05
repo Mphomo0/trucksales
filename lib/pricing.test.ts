@@ -27,6 +27,20 @@ describe('getCurrentPrice', () => {
     expect(info.campaign).toBe('black-friday')
   })
 
+  it('drops the campaign tag once the Black November window has ended', () => {
+    const info = getCurrentPrice(
+      1000,
+      800,
+      new Date('2026-12-02T00:00:00Z'),
+      new Date('2026-12-18T00:00:00Z'),
+      'black-friday',
+      new Date('2026-12-05T08:00:00Z'),
+    )
+    expect(info.isSpecial).toBe(true)
+    expect(info.currentPrice).toBe(800)
+    expect(info.campaign).toBeNull()
+  })
+
   it('an expired special reverts', () => {
     const info = getCurrentPrice(1000, 800, FROM, TO, null, new Date('2026-11-30T22:00:00Z'))
     expect(info.isSpecial).toBe(false)

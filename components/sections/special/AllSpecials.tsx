@@ -13,6 +13,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ikCard } from '@/lib/imagekit'
 import BlackFridayTag from '@/components/shared/BlackFridayTag'
+import { liveCampaign } from '@/lib/black-friday'
 import { useEffect, useState } from 'react'
 import {
   filterSpecials,
@@ -184,7 +185,7 @@ export default function AllSpecials({
                       height={300}
                       className="w-full h-48 object-cover"
                     />
-                    {vehicle.specialCampaign === 'black-friday' ? (
+                    {liveCampaign(vehicle.specialCampaign) === 'black-friday' ? (
                       <BlackFridayTag className="absolute top-2 right-2" />
                     ) : (
                       <Badge className="absolute top-2 right-2 bg-red-600">
@@ -211,7 +212,7 @@ export default function AllSpecials({
                           </p>
                         </div>
                       </div>
-                      {vehicle.specialCampaign === 'black-friday' &&
+                      {liveCampaign(vehicle.specialCampaign) === 'black-friday' &&
                         vehicle.vatPrice > vehicle.specialPrice && (
                           <p className="mt-1 text-sm font-bold text-red-600">
                             Save R{formatNumber(vehicle.vatPrice - vehicle.specialPrice)}
@@ -248,7 +249,7 @@ export default function AllSpecials({
                       height={300}
                       className="w-full h-48 object-cover"
                     />
-                    {spare.specialCampaign === 'black-friday' ? (
+                    {liveCampaign(spare.specialCampaign) === 'black-friday' ? (
                       <BlackFridayTag className="absolute top-2 right-2" />
                     ) : (
                       <Badge className="absolute top-2 right-2 bg-red-600">
@@ -281,7 +282,7 @@ export default function AllSpecials({
                           </p>
                         </div>
                       </div>
-                      {spare.specialCampaign === 'black-friday' &&
+                      {liveCampaign(spare.specialCampaign) === 'black-friday' &&
                         getSavingsPercent(spare.price, spare.specialPrice) > 0 && (
                           <p className="mt-1 text-sm font-bold text-red-600">
                             Save {getSavingsPercent(spare.price, spare.specialPrice)}%
