@@ -32,7 +32,7 @@ const brands = [
     href: '/brands/hino',
     description:
       '300-Series and 500-Series used trucks. Japanese reliability for city delivery and fleet work.',
-    models: '300-Series, 500-Series, FC',
+    models: '300-Series, 500-Series',
   },
   {
     name: 'Fuso',

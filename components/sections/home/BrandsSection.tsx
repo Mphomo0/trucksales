@@ -5,7 +5,7 @@ import Link from 'next/link'
 
 const brands = [
   { name: 'Isuzu', href: '/brands/isuzu', models: 'NPR, NQR, NPS, FRR, FSR, FVR, FVZ' },
-  { name: 'Hino', href: '/brands/hino', models: '300-Series, 500-Series, FC' },
+  { name: 'Hino', href: '/brands/hino', models: '300-Series, 500-Series' },
   { name: 'Fuso', href: '/brands/fuso', models: 'Canter, Fighter' },
   { name: 'UD Trucks', href: '/brands/ud-trucks', models: 'Condor, Croner' },
   { name: 'MAN', href: '/brands/man', models: 'TGL, TGM' },
