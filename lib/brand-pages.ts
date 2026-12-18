@@ -92,9 +92,9 @@ const BRAND_CONTENT = {
   },
   hino: {
     metaDescription:
-      'Browse used Hino trucks for sale in Gauteng. 300-Series, 500-Series & FC trucks. Visit our Alberton or Boksburg branch.',
+      'Browse used Hino trucks for sale in Gauteng. 300-Series & 500-Series trucks. Visit our Alberton or Boksburg branch.',
     socialDescription:
-      'Shop used Hino trucks in Gauteng. 300-Series, 500-Series and FC.',
+      'Shop used Hino trucks in Gauteng. 300-Series and 500-Series.',
     heroIntro:
       'Browse our range of used Hino 300-Series and 500-Series rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
     aboutHeading: 'Hino Trucks — Japanese Reliability for South African Roads',
@@ -116,12 +116,22 @@ const BRAND_CONTENT = {
       {
         question: 'Does A-Z Truck Sales sell used Hino trucks?',
         answer:
-          'Yes, we stock used Hino trucks including the 300-Series, 500-Series and FC models. Hino is one of our key brands due to its reputation for reliability and strong dealer support in South Africa.',
+          'Yes, we stock used Hino trucks including 300-Series and 500-Series models. Hino is one of our key brands due to its reputation for reliability and strong dealer support in South Africa.',
       },
       {
         question: 'What Hino truck models do you sell?',
         answer:
           'We sell used Hino 300-Series (ranging from 3.5 to 8.5 tons GVM) and 500-Series (8.5 to 18 tons GVM) in dropside, box body, refrigerated and curtain side configurations.',
+      },
+      {
+        question: 'Which used Hino truck suits my load?',
+        answer:
+          'Light 300-Series models such as the 614, 714, 815 and 915 suit payloads of roughly 1 to 5 tons for city delivery and service work. 500-Series models such as the 1626, 1627 and 1726 carry roughly 8 to 18 tons for route and distribution work. Payload depends on the body fitted, so confirm the figure for a specific truck with our team or compare trucks by size on our tonnage pages.',
+      },
+      {
+        question: 'How much does a used Hino truck cost?',
+        answer:
+          'Price depends on the model, year, mileage and body. Light 300-Series trucks sit at the lower end and 500-Series heavy rigids at the higher end. Every Hino in stock is listed on this page with its price including VAT, and our team can help you arrange vehicle finance.',
       },
       {
         question: 'Why buy a used Hino truck from A-Z?',

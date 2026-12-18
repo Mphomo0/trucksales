@@ -11,9 +11,15 @@ import { unstable_cache } from 'next/cache'
 import { prisma } from '@/lib/prisma'
 import ListingPrice, { listingPriceSelect } from '@/components/shared/ListingPrice'
 import RelatedGuides from '@/components/sections/shared/RelatedGuides'
-import { formatDisplayName } from '@/lib/text'
 import { BRAND_ROUTES } from '@/lib/brands'
 import { getBrandPage } from '@/lib/brand-pages'
+import {
+  brandMetaDescription,
+  buildModelGuide,
+  formatYearRange,
+  stockSummaryParts,
+  summarizeBrandStock,
+} from '@/lib/brand-stock'
 
 const SITE = 'https://www.a-ztrucksales.com'
 
@@ -32,9 +38,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = `Used ${brand.label} Trucks for Sale | A-Z Truck Sales`
   const url = `${SITE}/brands/${brand.slug}`
+  const vehicles = await getBrandVehicles(brand.match)
+  const description = brandMetaDescription(
+    brand.label,
+    summarizeBrandStock(vehicles),
+    brand.metaDescription
+  )
   return {
     title: { absolute: title },
-    description: brand.metaDescription,
+    description,
     alternates: { canonical: url },
     openGraph: {
       title,
@@ -76,6 +88,7 @@ const getBrandVehicles = unstable_cache(
         mileage: true,
         fuelType: true,
         transmission: true,
+        truckSize: true,
         images: true,
         slug: true,
       },
@@ -93,12 +106,8 @@ export default async function BrandPage({ params }: Props) {
   const pageUrl = `${SITE}/brands/${brand.slug}`
   const vehicles = await getBrandVehicles(brand.match)
 
-  const modelCounts = new Map<string, number>()
-  for (const v of vehicles) {
-    const model = formatDisplayName(v.model ?? '')
-    if (model) modelCounts.set(model, (modelCounts.get(model) ?? 0) + 1)
-  }
-  const modelChips = [...modelCounts.entries()].sort((a, b) => b[1] - a[1])
+  const summaryParts = stockSummaryParts(label, summarizeBrandStock(vehicles))
+  const modelGuide = buildModelGuide(vehicles)
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -175,8 +184,13 @@ export default async function BrandPage({ params }: Props) {
       <section className="bg-linear-to-r from-gray-900 to-gray-700 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">
-            {`Used ${label} Trucks for Sale in Gauteng`}
+            {`Used ${label} Trucks for Sale in Gauteng, South Africa`}
           </h1>
+          {summaryParts.length > 0 && (
+            <p className="text-lg font-semibold text-amber-400 mb-4">
+              {summaryParts.join(' · ')}
+            </p>
+          )}
           <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
             {brand.heroIntro}
           </p>
@@ -228,6 +242,64 @@ export default async function BrandPage({ params }: Props) {
         </div>
       </section>
 
+      {/* Model guide */}
+      {modelGuide.length > 0 && (
+        <section className="pb-20">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              {`${label} Models in Stock by Load Class`}
+            </h2>
+            <p className="text-lg text-gray-600 mb-8 max-w-3xl">
+              {`Every ${label} model we have in stock right now, with its model years and load class. Pick a load class to compare it with other brands of the same size.`}
+            </p>
+            <div className="overflow-x-auto rounded-lg border border-gray-200">
+              <table className="w-full text-left text-sm sm:text-base">
+                <thead className="bg-gray-50 text-gray-700">
+                  <tr>
+                    <th scope="col" className="px-4 py-3 font-semibold">Model</th>
+                    <th scope="col" className="px-4 py-3 font-semibold">Years</th>
+                    <th scope="col" className="px-4 py-3 font-semibold">In stock</th>
+                    <th scope="col" className="px-4 py-3 font-semibold">Load class</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-gray-200 bg-white">
+                  {modelGuide.map((row) => (
+                    <tr key={row.model}>
+                      <th scope="row" className="px-4 py-3 font-medium text-gray-900">
+                        {`${label} ${row.model}`}
+                      </th>
+                      <td className="px-4 py-3 text-gray-600 tabular-nums">
+                        {formatYearRange(row.minYear, row.maxYear) ?? '-'}
+                      </td>
+                      <td className="px-4 py-3 text-gray-600 tabular-nums">
+                        {row.count}
+                      </td>
+                      <td className="px-4 py-3">
+                        {row.buckets.length > 0 ? (
+                          <span className="flex flex-wrap gap-x-3 gap-y-1">
+                            {row.buckets.map((bucket) => (
+                              <Link
+                                key={bucket.slug}
+                                href={`/tonnage/${bucket.slug}`}
+                                className="text-amber-600 hover:underline"
+                              >
+                                {`${bucket.label} trucks`}
+                              </Link>
+                            ))}
+                          </span>
+                        ) : (
+                          <span className="text-gray-500">-</span>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Stock */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -238,21 +310,6 @@ export default async function BrandPage({ params }: Props) {
             {brand.stockIntro ??
               `Every ${label} truck currently in stock at our Gauteng branches.`}
           </p>
-          {modelChips.length > 0 && (
-            <ul
-              className="flex flex-wrap gap-2 mb-10"
-              aria-label="Models in stock"
-            >
-              {modelChips.map(([model, count]) => (
-                <li
-                  key={model}
-                  className="rounded-full border border-gray-300 bg-white px-3 py-1 text-sm text-gray-700"
-                >
-                  {model} ({count})
-                </li>
-              ))}
-            </ul>
-          )}
           {vehicles.length > 0 ? (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {vehicles.map((truck, i) => (
