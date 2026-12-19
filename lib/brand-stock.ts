@@ -46,7 +46,7 @@ export function baseModel(model: string | null | undefined): string {
   return formatDisplayName(model.replace(/\s*\d+(\.\d+)?\s*tons?\b/gi, ' '))
 }
 
-function currentPrice(v: BrandStockVehicle, now: Date): number | null {
+export function currentPrice(v: BrandStockVehicle, now: Date): number | null {
   if (!v.vatPrice) return null
   return getCurrentPrice(
     v.vatPrice,

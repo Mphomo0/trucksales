@@ -32,7 +32,7 @@ export const CONTENT_DATES = {
   '/guides/buying-guide': { published: '2026-06-16', modified: '2026-07-03' },
   '/guides/truck-body-types': { published: '2026-06-16', modified: '2026-08-05' },
   '/guides/cof-ready-trucks': { published: '2026-06-21', modified: '2026-08-05' },
-  '/guides/isuzu-vs-hino-vs-fuso': { published: '2026-06-21', modified: '2026-08-05' },
+  '/guides/isuzu-vs-hino-vs-fuso': { published: '2026-06-21', modified: '2026-12-19' },
   '/guides/choose-truck-for-construction-delivery-cold-storage': {
     published: '2026-06-21',
     modified: '2026-08-05',
