@@ -5,8 +5,14 @@
 import { preload } from 'react-dom'
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
+import { formatNumber } from '@/lib/format'
 
-/* <h1>A-Z Truck Sales Components</h1> */ export default function Hero() {
+/* <h1>A-Z Truck Sales Components</h1> */ export default function Hero({
+  priceRange,
+}: {
+  /** Live lowest and highest price incl. VAT; omitted when stock is empty. */
+  priceRange?: { from: number; to: number } | null
+}) {
   // Start the hero download from the document head, matched to the srcset above
   preload('/images/truckBg.webp', {
     as: 'image',
@@ -45,12 +51,17 @@ import Link from 'next/link'
             Used Trucks for Sale in Gauteng
           </h1>
 
-          <p className="text-base sm:text-xl md:text-2xl mb-6 md:mb-8 text-blue-100 max-w-2xl mx-auto">
-            A-Z Truck Sales supplies quality used rigid trucks, commercial
-            vehicles and truck spares from our Alberton and Boksburg branches.
-            We help businesses, fleet owners, contractors, logistics companies
-            and owner-drivers find reliable trucks for work across Gauteng and
-            South Africa.
+          <p className="text-base sm:text-lg md:text-xl mb-6 md:mb-8 text-blue-100 max-w-3xl mx-auto">
+            A-Z Truck Sales has sold used rigid trucks from two Gauteng
+            branches, in Alberton and Boksburg, since 1999. We keep more than
+            100 trucks in stock, from 1 to 35 tons, mostly Isuzu, UD, Hino and
+            Fuso
+            {priceRange
+              ? `, with stock priced from R${formatNumber(priceRange.from)} to R${formatNumber(priceRange.to)} including VAT`
+              : ''}
+            . Every truck is serviced in our own workshop and prepared to pass
+            its roadworthy test (COF) before it leaves the yard. We deliver
+            across South Africa.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center w-full sm:w-auto">
