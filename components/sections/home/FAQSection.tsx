@@ -10,87 +10,70 @@ const guideSections = [
   {
     heading: 'Where is A-Z Truck Sales located?',
     summary:
-      'A-Z Truck Sales has Gauteng branches in Alberton and Boksburg, serving local and South Africa-wide truck buyers in Alberton, Boksburg, Gauteng, East Rand, Johannesburg, Ekurhuleni and across South Africa.',
+      'We have two branches in Gauteng, in Alberton and Boksburg, serving Johannesburg, Ekurhuleni and the East Rand. We also deliver trucks across South Africa.',
     content: (
       <p>
-        A-Z Truck Sales has Gauteng branches in Alberton and Boksburg,
-        serving local and South Africa-wide truck buyers in Alberton,
-        Boksburg, Gauteng, East Rand, Johannesburg, Ekurhuleni and across
-        South Africa.
+        We have two branches in Gauteng, in Alberton and Boksburg, serving
+        Johannesburg, Ekurhuleni and the East Rand. We also deliver trucks
+        across South Africa.
       </p>
     ),
   },
   {
-    heading: 'How should I enquire about a truck?',
+    heading: 'Do your prices include VAT?',
     summary:
-      'Send the truck model, budget, payload need, body type, location and trade-in details so the dealer can respond faster. Include the work you need the truck for to help sales staff recommend a better-fit vehicle.',
+      'Yes, every price on our site includes VAT at the standard rate of 15%, and each listing also shows the price without VAT. VAT-registered businesses can usually claim that VAT back as input tax.',
     content: (
       <p>
-        Send the truck model, budget, payload need, body type, location and
-        trade-in details so the dealer can respond faster. Include the work
-        you need the truck for to help sales staff recommend a better-fit
-        vehicle.
+        Yes, every price on our site includes{' '}
+        <a
+          href="https://www.sars.gov.za/types-of-tax/value-added-tax/"
+          className="font-semibold text-gray-900 underline underline-offset-2 hover:text-amber-700"
+        >
+          VAT at the standard rate of 15%
+        </a>
+        , and each listing also shows the price without VAT. VAT-registered
+        businesses can usually claim that VAT back as input tax.
       </p>
     ),
   },
   {
-    heading: 'Are the trucks at A-Z Truck Sales COF-ready?',
+    heading: 'Can I trade in my current truck?',
     summary:
-      'Yes. Every truck we sell is prepared to meet the Certificate of Fitness (COF) roadworthiness standard before it leaves our yard, so it is either COF-current or ready to be submitted. Still confirm the COF status of the specific vehicle and what was checked or replaced.',
+      'Yes, we take trade-ins and put the value towards your next truck. Send us the make, model, mileage, condition and service history so we can value it before you visit.',
     content: (
       <p>
-        Yes. Every truck we sell is prepared to meet the Certificate of Fitness
-        (COF) roadworthiness standard before it leaves our yard, so it is
-        either COF-current or ready to be submitted for COF. Still confirm the
-        COF status of the specific vehicle, what was inspected or replaced, and
-        what still needs attention before the truck goes to work. A work-ready
-        truck reduces time off the road and prevents unexpected repair costs
-        after purchase.
+        Yes, we take trade-ins and put the value towards your next truck. Send
+        us the make, model, mileage, condition and service history so we can
+        value it before you visit.
       </p>
     ),
   },
   {
-    heading: 'Can I trade in my current truck at A-Z Truck Sales?',
+    heading: 'Do you offer finance on used trucks?',
     summary:
-      'A-Z Truck Sales considers trade-ins as part of the buying process. Bring details of your current truck — make, model, mileage, condition and service history — so the trade-in value can be assessed and applied toward your next vehicle.',
+      'Finance is available to qualifying buyers through our bank and lender partners. Have your ID, proof of income or business financials and bank statements ready before you apply.',
     content: (
       <p>
-        A-Z Truck Sales considers trade-ins as part of the buying process.
-        Bring details of your current truck — make, model, mileage, condition,
-        body type and service history — so the trade-in value can be properly
-        assessed. A trade-in can reduce the cost of your next vehicle and
-        simplifies the process of moving from one truck to another. Contact the
-        branch directly to discuss your specific trade-in before visiting.
+        Finance is available to qualifying buyers through our bank and lender
+        partners. Have your ID, proof of income or business financials and
+        bank statements ready, and read our{' '}
+        <Link href="/guides/finance-trade-ins-export" className="font-semibold text-gray-900 underline underline-offset-2 hover:text-amber-700">
+          guide to finance, trade-ins and export
+        </Link>
+        .
       </p>
     ),
   },
   {
-    heading: 'Does A-Z Truck Sales offer financing on used trucks?',
+    heading: 'Can I buy a truck for export to a neighbouring country?',
     summary:
-      'Financing options are available for qualifying buyers purchasing used trucks at A-Z Truck Sales. Speak to the sales team about what finance products apply to your situation, deposit requirements, repayment terms and which banks or lenders are used.',
+      'Yes, we sell to buyers in SADC countries such as Zimbabwe, Zambia, Botswana, Mozambique and Namibia. We help with the export paperwork, including NATIS clearance, roadworthy certificates and export permits.',
     content: (
       <p>
-        Financing options are available for qualifying buyers purchasing used
-        trucks at A-Z Truck Sales. Speak to the sales team about what finance
-        products apply to your business situation, deposit requirements,
-        repayment terms, and which banks or lenders are used. Having your ID,
-        proof of income or business financials, and bank statements ready
-        speeds up the approval process.
-      </p>
-    ),
-  },
-  {
-    heading: 'Can I buy a used truck from A-Z Truck Sales for use in SADC or export?',
-    summary:
-      'Buyers across South Africa and neighbouring SADC countries can enquire about used trucks at A-Z Truck Sales. Confirm export documentation, cross-border requirements, delivery or collection arrangements, and any additional preparation needed for the destination country before purchase.',
-    content: (
-      <p>
-        Buyers from South Africa and neighbouring SADC countries can enquire
-        about used commercial vehicles at A-Z Truck Sales. Before purchase,
-        confirm export documentation, cross-border permit requirements, delivery
-        or transport arrangements, and any additional mechanical preparation
-        needed for the destination country. Contact the branch directly to
-        discuss your specific export or delivery requirements.
+        Yes, we sell to buyers in SADC countries such as Zimbabwe, Zambia,
+        Botswana, Mozambique and Namibia. We help with the export paperwork,
+        including NATIS clearance, roadworthy certificates and export permits.
       </p>
     ),
   },
@@ -120,7 +103,7 @@ const faqSchema = {
               Buying from A-Z Truck Sales: your questions answered
             </h2>
             <p className="text-neutral-600 text-lg">
-              Branches, enquiries, COF, trade-ins, finance and export. For
+              Branches, VAT, trade-ins, finance and export. For
               advice on choosing and inspecting a used truck, read our{' '}
               <Link
                 href="/guides/buying-guide"

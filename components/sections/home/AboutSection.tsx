@@ -12,26 +12,26 @@ import Link from 'next/link'
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl font-bold text-gray-900 mb-6">
-              Used Trucks for Sale in Gauteng and South Africa
+              Why buy from A-Z Truck Sales?
             </h2>
             <p className="text-lg text-gray-600 mb-6">
-              A-Z Truck Sales is a Gauteng used truck dealer for businesses,
-              fleet owners, contractors, logistics operators and owner-drivers
-              looking for reliable commercial vehicles. From Alberton and
-              Boksburg, A-Z Truck Sales helps buyers compare rigid trucks, body
-              types, payload needs, mileage, condition, spares availability and
-              roadworthy preparation before choosing a vehicle.
+              We have sold used rigid trucks in Gauteng since 1999. We buy
+              trucks, recondition them in our own workshop and sell them to
+              fleet owners, contractors, logistics companies and owner-drivers
+              who need a truck that works from day one.
             </p>
             <p className="text-lg text-gray-600 mb-6">
-              Whether you are searching for{' '}
-              <Link href="/brands/isuzu" className="font-bold hover:underline"><strong>Isuzu trucks for sale in Gauteng</strong></Link>,{' '}
-              <Link href="/brands/hino" className="font-bold hover:underline"><strong>Hino trucks for sale in Gauteng</strong></Link>,{' '}
-              <Link href="/brands/mercedes-benz" className="font-bold hover:underline"><strong>Mercedes-Benz trucks in Gauteng</strong></Link>,{' '}
-              <Link href="/brands/fuso" className="font-bold hover:underline"><strong>Fuso trucks for sale in South Africa</strong></Link>,{' '}
-              <Link href="/brands/man" className="font-bold hover:underline"><strong>MAN trucks for sale in Gauteng</strong></Link>, or{' '}
-              <Link href="/spares" className="font-bold hover:underline"><strong>truck spares in South Africa</strong></Link>, the best starting
-              point is a dealer that understands both the truck and the work it
-              needs to do.
+              Having a workshop and a{' '}
+              <Link href="/spares" className="font-bold hover:underline">
+                truck spares business
+              </Link>{' '}
+              under one roof means we know what a truck needs before we price
+              it. You can{' '}
+              <Link href="/locations" className="font-bold hover:underline">
+                visit our Alberton and Boksburg branches
+              </Link>{' '}
+              to see stock, or send us the work you need a truck for and we
+              will suggest a match.
             </p>
 
             <div className="grid grid-cols-2 gap-4">
