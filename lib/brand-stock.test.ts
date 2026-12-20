@@ -149,6 +149,17 @@ describe('stock copy', () => {
     expect(description.length).toBeLessThanOrEqual(160)
   })
 
+  it('says "model" when all stock shares one year, like the hero summary', () => {
+    const description = brandMetaDescription(
+      'Mercedes-Benz',
+      { count: 1, minYear: 2012, maxYear: 2012, fromPrice: 511750 },
+      'fallback'
+    )
+    expect(description).toBe(
+      `1 used Mercedes-Benz truck for sale: 2012 model from R${formatNumber(511750)} incl. VAT. View at our Alberton or Boksburg branch in Gauteng.`
+    )
+  })
+
   it('falls back to static copy when nothing is in stock', () => {
     expect(
       brandMetaDescription(

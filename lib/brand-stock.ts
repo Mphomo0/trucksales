@@ -168,6 +168,7 @@ export function brandMetaDescription(
     summary.fromPrice != null
       ? ` from R${formatNumber(summary.fromPrice)} incl. VAT`
       : ''
-  const detail = years ? `: ${years} models${price}` : price ? `${price}` : ''
+  const models = summary.minYear === summary.maxYear ? 'model' : 'models'
+  const detail = years ? `: ${years} ${models}${price}` : price ? `${price}` : ''
   return `${summary.count} used ${label} ${trucks} for sale${detail}. View at our Alberton or Boksburg branch in Gauteng.`
 }

@@ -306,52 +306,52 @@ const BRAND_CONTENT = {
   },
   'mercedes-benz': {
     metaDescription:
-      'Browse used Mercedes-Benz trucks for sale in Gauteng. Atego, Axor & more. Visit our Alberton or Boksburg branch.',
+      'Browse used Mercedes-Benz trucks for sale in Gauteng, including Atego rigid trucks. Visit our Alberton or Boksburg branch.',
     socialDescription:
-      'Shop used Mercedes-Benz trucks in Gauteng. Atego, Axor and more.',
+      'Shop used Mercedes-Benz trucks in Gauteng, including Atego rigid trucks.',
     heroIntro:
-      'Browse our range of used Mercedes-Benz Atego and Axor rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
-    aboutHeading: 'Mercedes-Benz Trucks — Premium Engineering for Commercial Transport',
+      'Browse our range of used Mercedes-Benz rigid trucks, including the Atego. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
+    aboutHeading: 'Mercedes-Benz Trucks: Used Atego Trucks in Gauteng',
     about: [
-      'Mercedes-Benz is one of the world’s most recognised commercial vehicle brands, known for engineering excellence, driver comfort and advanced technology. In South Africa, Mercedes-Benz trucks are a popular choice for premium transport operations.',
-      'The Atego range covers light- to medium-duty work from 7.5 to 16 tons, making it ideal for distribution, refrigerated transport and municipal applications. The Axor range handles heavier work and long-distance routes.',
+      'Mercedes-Benz Trucks South Africa’s [current truck range](https://www.mercedes-benz-trucks.co.za/trucks/all-trucks) is the Actros, the Arocs and the Unimog. The Atego is not part of that range, so the Atego trucks we sell are used units.',
+      'Mercedes-Benz Trucks [markets the Atego for distribution haulage](https://www.mercedes-benz-trucks.com/int/en/trucks/atego-distribution.html). Our recent Mercedes-Benz stock includes a 2012 Atego 1318 with a dropside body, rated at 8 tons, with 308 000 km on the clock. It has been refurbished inside and out, fully serviced, and is sold with a COF.',
+      'Compare it with other makes on our [8 to 9 ton trucks](/tonnage/8-to-9-ton) and [dropside trucks](/body-types/dropside-trucks) pages. Our spares team can source [truck spares](/spares) on request, and we handle the paperwork for [exports to other African countries](/guides/finance-trade-ins-export).',
     ],
     whyHeading: 'Why Choose a Mercedes-Benz Truck?',
     whyPoints: [
-      'Premium build quality and engineering',
-      'Excellent driver comfort and cab features',
-      'Advanced safety and technology systems',
-      'Good long-distance and highway performance',
-      'Strong resale value in the used market',
-      'Extensive SA dealer and parts network',
+      'Actros, Arocs and Unimog sold new in South Africa',
+      'Atego built for distribution haulage',
+      'Recent Atego stock refurbished and sold with a COF',
+      'Viewing at our Alberton or Boksburg branch',
+      'Export paperwork handled for African buyers',
     ],
-    stockIntro: 'Recently added Mercedes-Benz trucks available at our Gauteng branches.',
+    stockIntro: 'Every Mercedes-Benz truck currently in stock at our Gauteng branches.',
     guides: ['buying-guide', 'what-to-check-before-buying', 'cof-ready-trucks'],
     faqs: [
       {
-        question: 'Does A-Z Truck Sales sell used Mercedes-Benz trucks?',
-        answer:
-          'Yes, we stock used Mercedes-Benz trucks including Atego and Axor models. Mercedes-Benz is a premium European brand valued for engineering, comfort and long-distance capability.',
-      },
-      {
         question: 'What Mercedes-Benz truck models do you sell?',
         answer:
-          'We sell used Mercedes-Benz Atego (light- to medium-duty) and Axor (medium- to heavy-duty) rigid trucks in dropside, box body, refrigerated and curtain side configurations.',
+          'We sell used Mercedes-Benz rigid trucks at our Alberton and Boksburg branches in Gauteng. Our recent stock includes a 2012 Atego 1318 dropside truck. Used Mercedes-Benz trucks come in dropside, box body, refrigerated and curtain side configurations, and our stock changes often, so check the trucks below or contact us for current availability.',
       },
       {
-        question: 'Why buy a used Mercedes-Benz truck from A-Z?',
+        question: 'Can I still buy a Mercedes-Benz Atego in South Africa?',
         answer:
-          'Mercedes-Benz trucks offer premium build quality, excellent driver comfort and strong resale value. They excel in long-distance and highway transport with robust drivetrains.',
+          'Yes, as a used truck. Mercedes-Benz Trucks South Africa’s current range is the Actros, Arocs and Unimog, so the Atego trucks we sell are used units. Check our stock below for the Atego models we have now.',
       },
       {
-        question: 'Are Mercedes-Benz truck spares available in South Africa?',
+        question: 'How much does a used Mercedes-Benz truck cost?',
         answer:
-          'Yes, Mercedes-Benz has an extensive dealer and parts network across South Africa. Parts availability is good, especially for popular models like the Atego and Axor.',
+          'It depends on the model, year, mileage and body. The summary at the top of this page shows the starting price, including VAT, of the Mercedes-Benz trucks we have in stock today.',
       },
       {
-        question: 'Are Mercedes-Benz trucks good for long-distance transport?',
+        question: 'Where can I view Mercedes-Benz trucks in Gauteng?',
         answer:
-          'Yes, Mercedes-Benz trucks excel in long-distance and highway transport. They offer excellent cab comfort, fuel-efficient engines and robust drivetrains for cross-country routes.',
+          'Every Mercedes-Benz truck we sell can be viewed at our Alberton or Boksburg branch in Gauteng. Our team can confirm which branch a truck is at before you visit.',
+      },
+      {
+        question: 'Are Mercedes-Benz truck spares available?',
+        answer:
+          'For factory Mercedes-Benz parts, contact a Mercedes-Benz Trucks dealer. Our spares team can also source specific parts on request, and we list tested truck engines and gearboxes on our spares page.',
       },
     ],
   },
