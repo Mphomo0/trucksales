@@ -256,6 +256,7 @@ export default function EditVehicle() {
     'honey sucker': 'This truck is suitable for waste removal, septic tank cleaning, and industrial liquid waste management.',
     cage: 'This truck is suitable for secure transport of goods, tools, and equipment requiring enclosed storage.',
     'other specialized': 'This truck is purpose-built for specialized commercial applications.',
+    bus: 'This bus is suitable for passenger transport for staff, schools, tours and other group travel.',
   }
 
   const defaultSuitableFor =
@@ -574,6 +575,7 @@ export default function EditVehicle() {
                       <SelectItem value="Other Specialized">
                         Other Specialized
                       </SelectItem>
+                      <SelectItem value="Bus">Bus</SelectItem>
                       <SelectItem value="Refrigerated Body">
                         Refrigerated Body
                       </SelectItem>

@@ -161,6 +161,7 @@ type VehicleFormData = z.input<typeof vehicleSchema>
     'honey sucker': 'This truck is suitable for waste removal, septic tank cleaning, and industrial liquid waste management.',
     cage: 'This truck is suitable for secure transport of goods, tools, and equipment requiring enclosed storage.',
     'other specialized': 'This truck is purpose-built for specialized commercial applications.',
+    bus: 'This bus is suitable for passenger transport for staff, schools, tours and other group travel.',
   }
 
   const defaultSuitableFor =
@@ -457,6 +458,7 @@ type VehicleFormData = z.input<typeof vehicleSchema>
                       <SelectItem value="other specialized">
                         Other Specialized
                       </SelectItem>
+                      <SelectItem value="bus">Bus</SelectItem>
                       <SelectItem value="refrigerated body">
                         Refrigerated Body
                       </SelectItem>

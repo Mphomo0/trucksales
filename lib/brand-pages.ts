@@ -254,50 +254,53 @@ const BRAND_CONTENT = {
   },
   man: {
     metaDescription:
-      'Browse used MAN trucks for sale in Gauteng. MAN TGL, TGM & heavy-duty trucks. Visit our Alberton or Boksburg branch.',
+      'Browse used MAN trucks and buses for sale in Gauteng, including TGM rigid trucks. Visit our Alberton or Boksburg branch.',
     socialDescription:
-      'Shop used MAN trucks in Gauteng. TGL, TGM and heavy-duty models.',
+      'Shop used MAN trucks and buses in Gauteng, including TGM rigid trucks.',
     heroIntro:
-      'Browse our range of used MAN TGL, TGM and heavy-duty rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
-    aboutHeading: 'MAN Trucks — German Engineering, South African Proven',
+      'Browse our range of used MAN TGM rigid trucks and MAN buses. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
+    aboutHeading: 'MAN Trucks: TGM and TGA Models in Gauteng',
     about: [
-      'MAN is one of Europe’s leading commercial vehicle manufacturers with a strong presence in South Africa. Known for build quality, driver comfort and fuel-efficient engines, MAN trucks are a popular choice for medium- to heavy-duty transport.',
-      'The TGL range is ideal for light-to-medium duty work up to 7.5 tons, while the TGM handles medium-duty work up to 18 tons. MAN also offers heavier rigid trucks for construction, bulk transport and long-distance logistics.',
+      'MAN Truck & Bus builds trucks and buses, and its [South African site covers the TGM, TGS and TGX truck ranges](https://www.man.eu/za/en/trucks/all-models/the-man-tgm/specifications/tgm_l-specifications.html). The TGM is MAN’s [medium-duty truck](https://www.man.eu/global/en/truck/all-models/the-man-tgm-and-man-tgl/overview/tgm_l-overview.html).',
+      '[MAN South Africa’s TGM specifications](https://www.man.eu/za/en/trucks/all-models/the-man-tgm/specifications/tgm_l-specifications.html) list a 6.9 litre six-cylinder D0836 engine in 184, 213 and 235 kW outputs, on 4x2, 4x4 and 6x2 chassis. MAN dealer [CFAO Mobility sells the TGM new](https://www.cfaomobility.co.za/new-trucks/man/tgm) as the TGM 18-280 4x2, TGM 18-240 4x4 and TGM 25-280 6x2. Our recent stock has included a 2021 TGM 25-280 with an 8.2 m curtain side body and mesh dropsides, sold with a COF.',
+      'We also sell used MAN buses. Recent stock has included 2007 MAN TGA26-350 71-seater buses with De Haan Challenger bodies at our Boksburg branch.',
+      'To compare MAN trucks with other makes, see our [10 to 18 ton trucks](/tonnage/10-to-18-ton) and [curtain side trucks](/body-types/curtain-side-trucks). Buying from outside South Africa? We handle the paperwork for [exports to other African countries](/guides/finance-trade-ins-export).',
     ],
     whyHeading: 'Why Choose a MAN Truck?',
     whyPoints: [
-      'German engineering and build quality',
-      'Excellent driver comfort and cab design',
-      'Fuel-efficient engine technology',
-      'Strong long-distance and highway capability',
-      'Well-established SA dealer and parts network',
+      'TGM, TGS and TGX ranges sold new in South Africa',
+      'TGM engines from 184 to 235 kW',
+      '4x2, 4x4 and 6x2 TGM chassis options',
+      'Used MAN buses as well as trucks',
+      'Export paperwork handled for African buyers',
     ],
+    stockIntro: 'Every MAN truck and bus currently in stock at our Gauteng branches.',
     guides: ['buying-guide', 'what-to-check-before-buying', 'cof-ready-trucks'],
     faqs: [
       {
-        question: 'Does A-Z Truck Sales sell used MAN trucks?',
-        answer:
-          'Yes, we stock used MAN trucks including TGL, TGM and heavier commercial models. MAN is a well-regarded European brand known for engineering quality and driver comfort.',
-      },
-      {
         question: 'What MAN truck models do you sell?',
         answer:
-          'We sell used MAN TGL (light-duty), TGM (medium-duty) and heavier rigid trucks in dropside, box body, refrigerated and curtain side configurations.',
+          'We sell used MAN trucks and buses at our Alberton and Boksburg branches in Gauteng. Our recent stock has included the MAN TGM 25-280 curtain side truck and MAN TGA26-350 buses. Used MAN trucks come in dropside, box body, refrigerated and curtain side configurations, and our MAN stock changes often, so check the vehicles below or contact us for current availability.',
       },
       {
-        question: 'Why buy a used MAN truck from A-Z?',
+        question: 'Do you sell used MAN buses?',
         answer:
-          'MAN trucks offer excellent build quality, strong performance and good long-distance capability. Their German engineering provides driver comfort, fuel efficiency and reliable operation.',
+          'Yes. We have sold MAN TGA26-350 71-seater buses with De Haan Challenger bodies from our Boksburg branch. Contact us to check which MAN buses are in stock now.',
       },
       {
-        question: 'Are MAN truck spares available in South Africa?',
+        question: 'How much does a used MAN truck cost?',
         answer:
-          'Yes, MAN has a well-established dealer and parts network across South Africa. We also stock common MAN spares at our branches for service items.',
+          'It depends on the model, year, mileage and body. The summary at the top of this page shows the starting price of the MAN trucks we have in stock today. For comparison, MAN dealer CFAO Mobility lists a new MAN TGM from R1 811 250.',
       },
       {
-        question: 'Are MAN trucks good for long-distance transport?',
+        question: 'Where can I view MAN trucks in Gauteng?',
         answer:
-          'Yes, MAN trucks are well-suited for long-distance routes. They are built for comfort, fuel efficiency and reliability on national roads, making them a strong choice for cross-province transport.',
+          'Every MAN truck and bus we sell can be viewed at our Alberton or Boksburg branch in Gauteng. Each listing shows its branch, and our team can confirm the viewing location before you visit.',
+      },
+      {
+        question: 'Are MAN truck spares available?',
+        answer:
+          'For factory MAN parts, contact a MAN dealer. Our spares team can also source specific parts on request, so contact us with the part you need.',
       },
     ],
   },

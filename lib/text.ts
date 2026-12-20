@@ -32,12 +32,17 @@ const KEEP_UPPER = new Set([
   'UD', 'MAN', 'FAW', 'VW', 'ECU', 'PTO', 'ABS', 'LHD', 'RHD', 'EGR', 'LPG',
   'NPR', 'NQR', 'NKR', 'FTR', 'FSR', 'FVR', 'FRR', 'GVR', 'FM', 'FH', 'FE',
   'FC', 'FD', 'TD', 'GH', 'RF', 'SUV', 'GMC', 'BMW', 'DAF', 'TATA',
+  'TGL', 'TGM', 'TGS', 'TGX', 'TGA', 'TGE',
 ])
 KEEP_UPPER.delete('TATA') // brand, not an acronym: "Tata"
+
+// Short words that are name particles, not codes: "De Haan", not "DE Haan".
+const TITLE_SHORT = new Set(['DE'])
 
 function formatToken(token: string): string {
   if (/\d/.test(token)) return token.toUpperCase()
   const upper = token.toUpperCase()
+  if (TITLE_SHORT.has(upper)) return upper.charAt(0) + upper.slice(1).toLowerCase()
   if (token.length <= 2 || KEEP_UPPER.has(upper)) return upper
   return upper.charAt(0) + upper.slice(1).toLowerCase()
 }
