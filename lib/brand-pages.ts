@@ -20,6 +20,7 @@ export interface BrandPageContent {
   socialDescription: string
   heroIntro: string
   aboutHeading: string
+  /** Paragraphs. May cite a source inline as `[text](https://...)`. */
   about: string[]
   /** Spelled out because the article goes by sound: "an Isuzu", "a UD". */
   whyHeading: string
@@ -156,42 +157,45 @@ const BRAND_CONTENT = {
     socialDescription:
       'Shop used Fuso trucks in Gauteng. Canter and Fighter models.',
     heroIntro:
-      'Browse our range of used Fuso Canter and Fighter rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
-    aboutHeading: 'Fuso Trucks — Light- and Medium-Duty Excellence',
+      'Browse our range of used Fuso Canter, FJ and Fighter rigid trucks, from 3 to 4 ton Canters for city delivery to 8 ton FJ16 and Fighter trucks for route work. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
+    aboutHeading: 'Fuso Trucks: Light- and Medium-Duty Excellence',
     about: [
-      'Fuso is a leading commercial vehicle brand with a strong reputation for light-duty trucks in South Africa. The Canter range is one of the most popular choices for city delivery, service vehicles and light commercial transport.',
-      'The Canter is available from 3.5 to 8.5 tons GVM, making it an ideal choice for businesses needing a manoeuvrable, fuel-efficient truck for urban routes. The Fighter range handles heavier medium-duty work up to 18 tons GVM.',
+      'Fuso is a Japanese commercial vehicle brand with a strong reputation for light-duty trucks in South Africa. The Canter range is a common choice for city delivery, service vehicles and light commercial transport.',
+      '[FUSO South Africa rates the Canter](https://www.fuso.co.za/vehicles/medium-commercial-vehicles-35t-85t-gvm-ldt/fuso-canter/) at 5 400 to 7 500 kg GVM with a payload of about 2 to 4 tons, making it an ideal choice for businesses needing a manoeuvrable truck for urban routes. For heavier route work, the [FJ](https://www.fuso.co.za/vehicles/heavy-commercial-vehicle-85-165t-gvm-mdt/fuso-fj-hcv/) and [Fighter FK/FM](https://www.fuso.co.za/vehicles/heavy-commercial-vehicle-85-165t-gvm-mdt/fuso-fighter-fkfm/) carry about 8 tons on a 16 000 kg GVM.',
+      'Fuso model codes tell you the size of the truck. The number before the dash is roughly the GVM in tons and the number after it is roughly the engine power in horsepower. The [Canter FE7-136 spec sheet](https://www.fuso.co.za/media/eweeiq40/canter_fe7-136_td_2021.pdf) lists a 7 500 kg GVM, 100 kW and a 6.8 m turning radius, the [FK13-240](https://www.fuso.co.za/media/ojnnrz2s/fighter_fk13-240_2021.pdf) lists 13 500 kg and 177 kW, and the [FJ16-230L](https://www.fuso.co.za/media/3pwftveo/fj16-230l_2021.pdf) lists 16 000 kg and 170 kW. That is why the same FE7 Canter can be called a 7 ton or a 4 ton truck: 7.5 tons is its GVM, while its body and payload allowance is 5 040 kg, so it carries about 4 tons once a body is fitted.',
     ],
     whyHeading: 'Why Choose a Fuso Truck?',
     whyPoints: [
-      'Excellent fuel economy — especially the Canter',
       'Tight turning circle for city driving',
+      'Canter models for loads of about 2 to 4 tons',
+      'FJ and Fighter models for loads of about 8 tons',
       'Reliable and easy to maintain',
       'Wide range of body configurations',
-      'Strong dealer network in South Africa',
       'Competitive pricing in the light-duty segment',
     ],
+    stockIntro:
+      'Every Fuso truck currently in stock at our Gauteng branches. FE models are Canters, and FJ, FK and FM models are the heavier FJ and Fighter trucks.',
     guides: ['isuzu-vs-hino-vs-fuso', 'buying-guide', 'what-to-check-before-buying'],
     faqs: [
       {
-        question: 'Does A-Z Truck Sales sell used Fuso trucks?',
+        question: 'What used Fuso trucks do you sell?',
         answer:
-          'Yes, we stock used Fuso trucks including the Canter and Fighter ranges. Fuso is one of our key brands, valued for its light-duty capability, fuel efficiency and parts availability.',
+          'We stock used Fuso Canter light-duty trucks and heavier FJ and Fighter FK/FM trucks. FUSO rates the Canter at 5 400 to 7 500 kg GVM and about 2 to 4 tons payload, and the FJ and Fighter FK/FM at 16 000 kg GVM and about 8 tons payload. We sell them in dropside, box body, refrigerated and curtain side configurations.',
       },
       {
-        question: 'What Fuso truck models do you sell?',
+        question: 'What does a 3, 4, 7 or 8 ton Fuso mean?',
         answer:
-          'We sell used Fuso Canter (3.5 to 8.5 tons GVM) and Fighter (8.5 to 18 tons GVM) rigid trucks in dropside, box body, refrigerated and curtain side configurations.',
+          'Usually a Canter or an FJ. In Fuso model codes the first number is roughly the GVM in tons, so an FE7 Canter has a 7.5 ton GVM but carries about 4 tons once a body is fitted. Light Canters such as the FE6 and FE7 suit loads of roughly 3 to 4 tons, and the FJ16, FK13 and FM16 suit about 8 tons. Payload depends on the body fitted, so confirm the figure for a specific truck with our team or compare trucks by size on our tonnage pages.',
       },
       {
-        question: 'Why buy a used Fuso truck from A-Z?',
+        question: 'How much does a used Fuso truck cost?',
         answer:
-          'Our Canter range is especially popular for city delivery and light commercial work. Fuso trucks offer excellent fuel economy, tight turning circles and reliable performance.',
+          'Price depends on the model, year, mileage and body. Canter light-duty trucks sit at the lower end and FJ and Fighter trucks at the higher end. Every Fuso in stock is listed on this page with its price including VAT, and our team can help you arrange vehicle finance.',
       },
       {
         question: 'Are Fuso Canter trucks good for city delivery?',
         answer:
-          'Yes, the Fuso Canter is one of the most popular light-duty trucks for city delivery in South Africa. Its tight turning circle, good fuel economy and 3.5 to 8.5 ton GVM range make it ideal for urban routes.',
+          'Yes, the Fuso Canter is a popular light-duty truck for city delivery in South Africa. Its tight turning circle, 6.8 m on the FE7-136, and its 5 400 to 7 500 kg GVM range make it ideal for urban routes.',
       },
       {
         question: 'Where can I view Fuso trucks in Gauteng?',
