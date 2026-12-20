@@ -46,6 +46,18 @@ describe('formatDisplayName', () => {
     expect(formatDisplayName('MAN')).toBe('MAN')
   })
 
+  it('keeps MAN range names upright', () => {
+    expect(formatDisplayName('Tgm 25-280')).toBe('TGM 25-280')
+    expect(formatDisplayName('tgl')).toBe('TGL')
+    expect(formatDisplayName('TGA26-350 71 Seater Bus')).toBe('TGA26-350 71 Seater Bus')
+    expect(formatDisplayName('tgs tgx tge')).toBe('TGS TGX TGE')
+  })
+
+  it('title-cases the name particle "de" instead of treating it as a code', () => {
+    expect(formatDisplayName('DE Haan Challenger')).toBe('De Haan Challenger')
+    expect(formatDisplayName('de haan')).toBe('De Haan')
+  })
+
   it('title-cases plain brand and body words', () => {
     expect(formatDisplayName('isuzu')).toBe('Isuzu')
     expect(formatDisplayName('mercedes benz')).toBe('Mercedes Benz')

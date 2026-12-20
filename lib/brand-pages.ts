@@ -20,6 +20,7 @@ export interface BrandPageContent {
   socialDescription: string
   heroIntro: string
   aboutHeading: string
+  /** Paragraphs. May cite a source inline as `[text](https://...)`. */
   about: string[]
   /** Spelled out because the article goes by sound: "an Isuzu", "a UD". */
   whyHeading: string
@@ -41,47 +42,43 @@ const BRAND_CONTENT = {
     socialDescription:
       'Shop used Isuzu trucks in Gauteng. N-Series and F-Series rigid trucks.',
     heroIntro:
-      'Browse our range of used Isuzu N-Series and F-Series rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
-    aboutHeading: 'Isuzu Trucks — Built for South African Roads',
+      'Browse our range of used Isuzu N-Series and F-Series rigid trucks, from NPR 400 delivery trucks to FTR 850 8 ton trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
+    aboutHeading: 'Isuzu Trucks: Built for South African Roads',
     about: [
-      'Isuzu is one of South Africa’s most trusted commercial vehicle brands. With a strong local manufacturing presence, extensive dealer network and excellent parts availability, Isuzu trucks are a popular choice for delivery, distribution, construction and medium-duty transport.',
-      'The N-Series range (NPR, NQR, NPS) is ideal for city delivery and medium-duty work, while the F-Series range (FRR, FSR, FVR, FVZ) handles heavier loads and longer distance routes. Both ranges are available in dropside, box body, refrigerated and curtain side configurations.',
+      'Isuzu is a well-known commercial vehicle brand in South Africa, and its trucks are a popular choice for delivery, distribution, construction and medium-duty transport. Isuzu Motors South Africa backs its trucks locally, and you can find the nearest Isuzu truck dealer on its [dealer locator](https://www.isuzu.co.za/locator?vehicles=trucks).',
+      'The N-Series (NMR, NPR, NQR) is ideal for city delivery and medium-duty work, while the F-Series (FRR, FSR, FTR, FVM, FVZ) handles heavier loads and longer distance routes. [Isuzu South Africa rates the N-Series](https://www.isuzu.co.za/trucks) at 4 200 to 8 999 kg GVM and the F-Series at 11 000 to 26 000 kg. Both ranges are available in dropside, box body, refrigerated and curtain side configurations.',
+      'The number in an Isuzu model name points to its size class. On the [Isuzu F-Series spec sheet](https://ik.imagekit.io/isuzu/isuzu/trucks/f-series/F-SERIES%20range%20specifications_May%202023.pdf) the FRR 550 and FRR 600 have an 11 000 kg GVM, the FSR 800 has 14 000 kg and the FTR 850 has 15 500 kg, with body and payload allowances of about 7 500, 10 100 and 10 440 kg. That is why an FTR 850 is sold as an 8 ton truck: it carries roughly 8 tons once a body is fitted. At the light end, the NPR 300, NPR 400 and NQR 500 we stock sit in the 3 to 5 ton class, and many of them are AMT automatics.',
+      'We also stock [Isuzu truck spares](/spares) at our branches, including engines and gearboxes for common N-Series and F-Series models.',
     ],
     whyHeading: 'Why Choose an Isuzu Truck?',
     whyPoints: [
-      'Excellent parts availability across South Africa',
-      'Strong resale value',
-      'Reliable diesel engines with long service intervals',
+      'Isuzu truck dealers across South Africa',
+      'N-Series and F-Series from 4.2 to 26 tons GVM',
+      'AMT automatic versions of many models',
       'Wide range of body configurations',
-      'Extensive dealer and service network',
-      'Suitable for GVM from 3.5 to 18 tons',
+      'Spares stocked at our Gauteng branches',
     ],
     guides: ['isuzu-vs-hino-vs-fuso', 'buying-guide', 'what-to-check-before-buying'],
     faqs: [
       {
-        question: 'Does A-Z Truck Sales sell used Isuzu trucks in Gauteng?',
-        answer:
-          'Yes, we stock used Isuzu trucks for sale including N-Series and F-Series models. Isuzu is one of our most popular brands due to strong parts availability, reliable engines and broad dealer network across South Africa.',
-      },
-      {
         question: 'What Isuzu truck models do you sell?',
         answer:
-          'We sell used Isuzu N-Series (NPR, NQR, NPS) and F-Series (FRR, FSR, FVR, FVZ) rigid trucks in various body configurations including dropside, box body, refrigerated and curtain side.',
+          'We stock used Isuzu N-Series trucks (NMR, NPR and NQR) and F-Series trucks (FRR, FSR, FTR, FVM and FVZ) at our Alberton and Boksburg branches in Gauteng, in dropside, box body, refrigerated and curtain side configurations. Isuzu South Africa rates the N-Series at 4 200 to 8 999 kg GVM and the F-Series at 11 000 to 26 000 kg.',
       },
       {
         question: 'Do you have used Isuzu NPR trucks for sale?',
         answer:
-          'Yes, the Isuzu NPR is one of our most popular models and stock changes regularly. The NPR is well suited to city delivery, retail distribution and service work, with strong parts availability across South Africa. Check our current stock below or contact us for the latest NPR availability.',
+          'Yes, the Isuzu NPR is one of our most popular models and stock changes regularly. We often have the NPR 400 and sometimes the NPR 300, both in the 3 to 5 ton class, in manual and AMT automatic versions. The NPR is well suited to city delivery, retail distribution and service work. Check our current stock below or contact us for the latest NPR availability.',
       },
       {
-        question: 'Why buy a used Isuzu truck from A-Z?',
+        question: 'Which used Isuzu suits my load?',
         answer:
-          'Our team knows the Isuzu range and can match the right model to your payload and route. Isuzu offers excellent parts availability, strong resale value and reliable diesel engines.',
+          'As a rough guide, the NMR 250 suits loads of about 1 to 2.5 tons, the NPR 300, NPR 400 and NQR 500 about 3 to 5 tons, the FRR 550 and FRR 600 about 6 to 7 tons, the FSR 800 and FTR 850 about 8 to 9 tons, and the FVM 1200 and FVZ 1400 10 tons and up. Payload depends on the body fitted, so confirm the figure for a specific truck with our team, who can match the right model to your payload and route, or compare trucks by size on our tonnage pages.',
       },
       {
         question: 'Are Isuzu truck spares available?',
         answer:
-          'Isuzu has one of the strongest parts supply networks in South Africa. We also stock Isuzu truck spares at our branches for common service items.',
+          'Yes. Isuzu parts are available through Isuzu truck dealers, and we also stock Isuzu truck spares at our branches for common service items.',
       },
       {
         question: 'Do you help with Isuzu truck financing?',
@@ -156,42 +153,45 @@ const BRAND_CONTENT = {
     socialDescription:
       'Shop used Fuso trucks in Gauteng. Canter and Fighter models.',
     heroIntro:
-      'Browse our range of used Fuso Canter and Fighter rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
-    aboutHeading: 'Fuso Trucks — Light- and Medium-Duty Excellence',
+      'Browse our range of used Fuso Canter, FJ and Fighter rigid trucks, from 3 to 4 ton Canters for city delivery to 8 ton FJ16 and Fighter trucks for route work. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
+    aboutHeading: 'Fuso Trucks: Light- and Medium-Duty Excellence',
     about: [
-      'Fuso is a leading commercial vehicle brand with a strong reputation for light-duty trucks in South Africa. The Canter range is one of the most popular choices for city delivery, service vehicles and light commercial transport.',
-      'The Canter is available from 3.5 to 8.5 tons GVM, making it an ideal choice for businesses needing a manoeuvrable, fuel-efficient truck for urban routes. The Fighter range handles heavier medium-duty work up to 18 tons GVM.',
+      'Fuso is a Japanese commercial vehicle brand with a strong reputation for light-duty trucks in South Africa. The Canter range is a common choice for city delivery, service vehicles and light commercial transport.',
+      '[FUSO South Africa rates the Canter](https://www.fuso.co.za/vehicles/medium-commercial-vehicles-35t-85t-gvm-ldt/fuso-canter/) at 5 400 to 7 500 kg GVM with a payload of about 2 to 4 tons, making it an ideal choice for businesses needing a manoeuvrable truck for urban routes. For heavier route work, the [FJ](https://www.fuso.co.za/vehicles/heavy-commercial-vehicle-85-165t-gvm-mdt/fuso-fj-hcv/) and [Fighter FK/FM](https://www.fuso.co.za/vehicles/heavy-commercial-vehicle-85-165t-gvm-mdt/fuso-fighter-fkfm/) carry about 8 tons on a 16 000 kg GVM.',
+      'Fuso model codes tell you the size of the truck. The number before the dash is roughly the GVM in tons and the number after it is roughly the engine power in horsepower. The [Canter FE7-136 spec sheet](https://www.fuso.co.za/media/eweeiq40/canter_fe7-136_td_2021.pdf) lists a 7 500 kg GVM, 100 kW and a 6.8 m turning radius, the [FK13-240](https://www.fuso.co.za/media/ojnnrz2s/fighter_fk13-240_2021.pdf) lists 13 500 kg and 177 kW, and the [FJ16-230L](https://www.fuso.co.za/media/3pwftveo/fj16-230l_2021.pdf) lists 16 000 kg and 170 kW. That is why the same FE7 Canter can be called a 7 ton or a 4 ton truck: 7.5 tons is its GVM, while its body and payload allowance is 5 040 kg, so it carries about 4 tons once a body is fitted.',
     ],
     whyHeading: 'Why Choose a Fuso Truck?',
     whyPoints: [
-      'Excellent fuel economy — especially the Canter',
       'Tight turning circle for city driving',
+      'Canter models for loads of about 2 to 4 tons',
+      'FJ and Fighter models for loads of about 8 tons',
       'Reliable and easy to maintain',
       'Wide range of body configurations',
-      'Strong dealer network in South Africa',
       'Competitive pricing in the light-duty segment',
     ],
+    stockIntro:
+      'Every Fuso truck currently in stock at our Gauteng branches. FE models are Canters, and FJ, FK and FM models are the heavier FJ and Fighter trucks.',
     guides: ['isuzu-vs-hino-vs-fuso', 'buying-guide', 'what-to-check-before-buying'],
     faqs: [
       {
-        question: 'Does A-Z Truck Sales sell used Fuso trucks?',
+        question: 'What used Fuso trucks do you sell?',
         answer:
-          'Yes, we stock used Fuso trucks including the Canter and Fighter ranges. Fuso is one of our key brands, valued for its light-duty capability, fuel efficiency and parts availability.',
+          'We stock used Fuso Canter light-duty trucks and heavier FJ and Fighter FK/FM trucks. FUSO rates the Canter at 5 400 to 7 500 kg GVM and about 2 to 4 tons payload, and the FJ and Fighter FK/FM at 16 000 kg GVM and about 8 tons payload. We sell them in dropside, box body, refrigerated and curtain side configurations.',
       },
       {
-        question: 'What Fuso truck models do you sell?',
+        question: 'What does a 3, 4, 7 or 8 ton Fuso mean?',
         answer:
-          'We sell used Fuso Canter (3.5 to 8.5 tons GVM) and Fighter (8.5 to 18 tons GVM) rigid trucks in dropside, box body, refrigerated and curtain side configurations.',
+          'Usually a Canter or an FJ. In Fuso model codes the first number is roughly the GVM in tons, so an FE7 Canter has a 7.5 ton GVM but carries about 4 tons once a body is fitted. Light Canters such as the FE6 and FE7 suit loads of roughly 3 to 4 tons, and the FJ16, FK13 and FM16 suit about 8 tons. Payload depends on the body fitted, so confirm the figure for a specific truck with our team or compare trucks by size on our tonnage pages.',
       },
       {
-        question: 'Why buy a used Fuso truck from A-Z?',
+        question: 'How much does a used Fuso truck cost?',
         answer:
-          'Our Canter range is especially popular for city delivery and light commercial work. Fuso trucks offer excellent fuel economy, tight turning circles and reliable performance.',
+          'Price depends on the model, year, mileage and body. Canter light-duty trucks sit at the lower end and FJ and Fighter trucks at the higher end. Every Fuso in stock is listed on this page with its price including VAT, and our team can help you arrange vehicle finance.',
       },
       {
         question: 'Are Fuso Canter trucks good for city delivery?',
         answer:
-          'Yes, the Fuso Canter is one of the most popular light-duty trucks for city delivery in South Africa. Its tight turning circle, good fuel economy and 3.5 to 8.5 ton GVM range make it ideal for urban routes.',
+          'Yes, the Fuso Canter is a popular light-duty truck for city delivery in South Africa. Its tight turning circle, 6.8 m on the FE7-136, and its 5 400 to 7 500 kg GVM range make it ideal for urban routes.',
       },
       {
         question: 'Where can I view Fuso trucks in Gauteng?',
@@ -254,101 +254,104 @@ const BRAND_CONTENT = {
   },
   man: {
     metaDescription:
-      'Browse used MAN trucks for sale in Gauteng. MAN TGL, TGM & heavy-duty trucks. Visit our Alberton or Boksburg branch.',
+      'Browse used MAN trucks and buses for sale in Gauteng, including TGM rigid trucks. Visit our Alberton or Boksburg branch.',
     socialDescription:
-      'Shop used MAN trucks in Gauteng. TGL, TGM and heavy-duty models.',
+      'Shop used MAN trucks and buses in Gauteng, including TGM rigid trucks.',
     heroIntro:
-      'Browse our range of used MAN TGL, TGM and heavy-duty rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
-    aboutHeading: 'MAN Trucks — German Engineering, South African Proven',
+      'Browse our range of used MAN TGM rigid trucks and MAN buses. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
+    aboutHeading: 'MAN Trucks: TGM and TGA Models in Gauteng',
     about: [
-      'MAN is one of Europe’s leading commercial vehicle manufacturers with a strong presence in South Africa. Known for build quality, driver comfort and fuel-efficient engines, MAN trucks are a popular choice for medium- to heavy-duty transport.',
-      'The TGL range is ideal for light-to-medium duty work up to 7.5 tons, while the TGM handles medium-duty work up to 18 tons. MAN also offers heavier rigid trucks for construction, bulk transport and long-distance logistics.',
+      'MAN Truck & Bus builds trucks and buses, and its [South African site covers the TGM, TGS and TGX truck ranges](https://www.man.eu/za/en/trucks/all-models/the-man-tgm/specifications/tgm_l-specifications.html). The TGM is MAN’s [medium-duty truck](https://www.man.eu/global/en/truck/all-models/the-man-tgm-and-man-tgl/overview/tgm_l-overview.html).',
+      '[MAN South Africa’s TGM specifications](https://www.man.eu/za/en/trucks/all-models/the-man-tgm/specifications/tgm_l-specifications.html) list a 6.9 litre six-cylinder D0836 engine in 184, 213 and 235 kW outputs, on 4x2, 4x4 and 6x2 chassis. MAN dealer [CFAO Mobility sells the TGM new](https://www.cfaomobility.co.za/new-trucks/man/tgm) as the TGM 18-280 4x2, TGM 18-240 4x4 and TGM 25-280 6x2. Our recent stock has included a 2021 TGM 25-280 with an 8.2 m curtain side body and mesh dropsides, sold with a COF.',
+      'We also sell used MAN buses. Recent stock has included 2007 MAN TGA26-350 71-seater buses with De Haan Challenger bodies at our Boksburg branch.',
+      'To compare MAN trucks with other makes, see our [10 to 18 ton trucks](/tonnage/10-to-18-ton) and [curtain side trucks](/body-types/curtain-side-trucks). Buying from outside South Africa? We handle the paperwork for [exports to other African countries](/guides/finance-trade-ins-export).',
     ],
     whyHeading: 'Why Choose a MAN Truck?',
     whyPoints: [
-      'German engineering and build quality',
-      'Excellent driver comfort and cab design',
-      'Fuel-efficient engine technology',
-      'Strong long-distance and highway capability',
-      'Well-established SA dealer and parts network',
+      'TGM, TGS and TGX ranges sold new in South Africa',
+      'TGM engines from 184 to 235 kW',
+      '4x2, 4x4 and 6x2 TGM chassis options',
+      'Used MAN buses as well as trucks',
+      'Export paperwork handled for African buyers',
     ],
+    stockIntro: 'Every MAN truck and bus currently in stock at our Gauteng branches.',
     guides: ['buying-guide', 'what-to-check-before-buying', 'cof-ready-trucks'],
     faqs: [
       {
-        question: 'Does A-Z Truck Sales sell used MAN trucks?',
-        answer:
-          'Yes, we stock used MAN trucks including TGL, TGM and heavier commercial models. MAN is a well-regarded European brand known for engineering quality and driver comfort.',
-      },
-      {
         question: 'What MAN truck models do you sell?',
         answer:
-          'We sell used MAN TGL (light-duty), TGM (medium-duty) and heavier rigid trucks in dropside, box body, refrigerated and curtain side configurations.',
+          'We sell used MAN trucks and buses at our Alberton and Boksburg branches in Gauteng. Our recent stock has included the MAN TGM 25-280 curtain side truck and MAN TGA26-350 buses. Used MAN trucks come in dropside, box body, refrigerated and curtain side configurations, and our MAN stock changes often, so check the vehicles below or contact us for current availability.',
       },
       {
-        question: 'Why buy a used MAN truck from A-Z?',
+        question: 'Do you sell used MAN buses?',
         answer:
-          'MAN trucks offer excellent build quality, strong performance and good long-distance capability. Their German engineering provides driver comfort, fuel efficiency and reliable operation.',
+          'Yes. We have sold MAN TGA26-350 71-seater buses with De Haan Challenger bodies from our Boksburg branch. Contact us to check which MAN buses are in stock now.',
       },
       {
-        question: 'Are MAN truck spares available in South Africa?',
+        question: 'How much does a used MAN truck cost?',
         answer:
-          'Yes, MAN has a well-established dealer and parts network across South Africa. We also stock common MAN spares at our branches for service items.',
+          'It depends on the model, year, mileage and body. The summary at the top of this page shows the starting price of the MAN trucks we have in stock today. For comparison, MAN dealer CFAO Mobility lists a new MAN TGM from R1 811 250.',
       },
       {
-        question: 'Are MAN trucks good for long-distance transport?',
+        question: 'Where can I view MAN trucks in Gauteng?',
         answer:
-          'Yes, MAN trucks are well-suited for long-distance routes. They are built for comfort, fuel efficiency and reliability on national roads, making them a strong choice for cross-province transport.',
+          'Every MAN truck and bus we sell can be viewed at our Alberton or Boksburg branch in Gauteng. Each listing shows its branch, and our team can confirm the viewing location before you visit.',
+      },
+      {
+        question: 'Are MAN truck spares available?',
+        answer:
+          'For factory MAN parts, contact a MAN dealer. Our spares team can also source specific parts on request, so contact us with the part you need.',
       },
     ],
   },
   'mercedes-benz': {
     metaDescription:
-      'Browse used Mercedes-Benz trucks for sale in Gauteng. Atego, Axor & more. Visit our Alberton or Boksburg branch.',
+      'Browse used Mercedes-Benz trucks for sale in Gauteng, including Atego rigid trucks. Visit our Alberton or Boksburg branch.',
     socialDescription:
-      'Shop used Mercedes-Benz trucks in Gauteng. Atego, Axor and more.',
+      'Shop used Mercedes-Benz trucks in Gauteng, including Atego rigid trucks.',
     heroIntro:
-      'Browse our range of used Mercedes-Benz Atego and Axor rigid trucks. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
-    aboutHeading: 'Mercedes-Benz Trucks — Premium Engineering for Commercial Transport',
+      'Browse our range of used Mercedes-Benz rigid trucks, including the Atego. Every vehicle is available for viewing at our Alberton or Boksburg branch.',
+    aboutHeading: 'Mercedes-Benz Trucks: Used Atego Trucks in Gauteng',
     about: [
-      'Mercedes-Benz is one of the world’s most recognised commercial vehicle brands, known for engineering excellence, driver comfort and advanced technology. In South Africa, Mercedes-Benz trucks are a popular choice for premium transport operations.',
-      'The Atego range covers light- to medium-duty work from 7.5 to 16 tons, making it ideal for distribution, refrigerated transport and municipal applications. The Axor range handles heavier work and long-distance routes.',
+      'Mercedes-Benz Trucks South Africa’s [current truck range](https://www.mercedes-benz-trucks.co.za/trucks/all-trucks) is the Actros, the Arocs and the Unimog. The Atego is not part of that range, so the Atego trucks we sell are used units.',
+      'Mercedes-Benz Trucks [markets the Atego for distribution haulage](https://www.mercedes-benz-trucks.com/int/en/trucks/atego-distribution.html). Our recent Mercedes-Benz stock includes a 2012 Atego 1318 with a dropside body, rated at 8 tons, with 308 000 km on the clock. It has been refurbished inside and out, fully serviced, and is sold with a COF.',
+      'Compare it with other makes on our [8 to 9 ton trucks](/tonnage/8-to-9-ton) and [dropside trucks](/body-types/dropside-trucks) pages. Our spares team can source [truck spares](/spares) on request, and we handle the paperwork for [exports to other African countries](/guides/finance-trade-ins-export).',
     ],
     whyHeading: 'Why Choose a Mercedes-Benz Truck?',
     whyPoints: [
-      'Premium build quality and engineering',
-      'Excellent driver comfort and cab features',
-      'Advanced safety and technology systems',
-      'Good long-distance and highway performance',
-      'Strong resale value in the used market',
-      'Extensive SA dealer and parts network',
+      'Actros, Arocs and Unimog sold new in South Africa',
+      'Atego built for distribution haulage',
+      'Recent Atego stock refurbished and sold with a COF',
+      'Viewing at our Alberton or Boksburg branch',
+      'Export paperwork handled for African buyers',
     ],
-    stockIntro: 'Recently added Mercedes-Benz trucks available at our Gauteng branches.',
+    stockIntro: 'Every Mercedes-Benz truck currently in stock at our Gauteng branches.',
     guides: ['buying-guide', 'what-to-check-before-buying', 'cof-ready-trucks'],
     faqs: [
       {
-        question: 'Does A-Z Truck Sales sell used Mercedes-Benz trucks?',
-        answer:
-          'Yes, we stock used Mercedes-Benz trucks including Atego and Axor models. Mercedes-Benz is a premium European brand valued for engineering, comfort and long-distance capability.',
-      },
-      {
         question: 'What Mercedes-Benz truck models do you sell?',
         answer:
-          'We sell used Mercedes-Benz Atego (light- to medium-duty) and Axor (medium- to heavy-duty) rigid trucks in dropside, box body, refrigerated and curtain side configurations.',
+          'We sell used Mercedes-Benz rigid trucks at our Alberton and Boksburg branches in Gauteng. Our recent stock includes a 2012 Atego 1318 dropside truck. Used Mercedes-Benz trucks come in dropside, box body, refrigerated and curtain side configurations, and our stock changes often, so check the trucks below or contact us for current availability.',
       },
       {
-        question: 'Why buy a used Mercedes-Benz truck from A-Z?',
+        question: 'Can I still buy a Mercedes-Benz Atego in South Africa?',
         answer:
-          'Mercedes-Benz trucks offer premium build quality, excellent driver comfort and strong resale value. They excel in long-distance and highway transport with robust drivetrains.',
+          'Yes, as a used truck. Mercedes-Benz Trucks South Africa’s current range is the Actros, Arocs and Unimog, so the Atego trucks we sell are used units. Check our stock below for the Atego models we have now.',
       },
       {
-        question: 'Are Mercedes-Benz truck spares available in South Africa?',
+        question: 'How much does a used Mercedes-Benz truck cost?',
         answer:
-          'Yes, Mercedes-Benz has an extensive dealer and parts network across South Africa. Parts availability is good, especially for popular models like the Atego and Axor.',
+          'It depends on the model, year, mileage and body. The summary at the top of this page shows the starting price, including VAT, of the Mercedes-Benz trucks we have in stock today.',
       },
       {
-        question: 'Are Mercedes-Benz trucks good for long-distance transport?',
+        question: 'Where can I view Mercedes-Benz trucks in Gauteng?',
         answer:
-          'Yes, Mercedes-Benz trucks excel in long-distance and highway transport. They offer excellent cab comfort, fuel-efficient engines and robust drivetrains for cross-country routes.',
+          'Every Mercedes-Benz truck we sell can be viewed at our Alberton or Boksburg branch in Gauteng. Our team can confirm which branch a truck is at before you visit.',
+      },
+      {
+        question: 'Are Mercedes-Benz truck spares available?',
+        answer:
+          'For factory Mercedes-Benz parts, contact a Mercedes-Benz Trucks dealer. Our spares team can also source specific parts on request, and we list tested truck engines and gearboxes on our spares page.',
       },
     ],
   },

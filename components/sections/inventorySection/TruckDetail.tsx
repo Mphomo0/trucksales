@@ -67,6 +67,7 @@ const USE_CASES: Record<string, string> = {
   cage: 'secure transport of goods, tools and equipment requiring enclosed storage.',
   'mass side': 'heavy bulk transport, including mining, construction and aggregate materials.',
   'other specialized': 'specialized commercial applications.',
+  bus: 'passenger transport for staff, schools, tours and other group travel.',
 }
 
 interface VehicleImage {
@@ -109,6 +110,7 @@ interface Props {
   const altBase = `${vehicle.year} ${formatDisplayName(vehicle.make)} ${formatDisplayName(vehicle.model)}${vehicle.bodyType ? ` ${vehicle.bodyType}` : ''}`
   const bodyType = (vehicle.bodyType ?? '').toLowerCase().trim()
   const useCase = USE_CASES[bodyType] || 'reliable commercial transport for their daily operations.'
+  const vehicleNoun = bodyType === 'bus' ? 'bus' : 'truck'
 
   return (
     <div className="min-h-screen bg-background">
@@ -215,7 +217,7 @@ interface Props {
 
                   {/* Auto-generated suitable-for + stored description */}
                   <p className="text-gray-600 leading-relaxed mb-4">
-                    This truck may be suitable for businesses needing {useCase} Contact our team to confirm current availability, viewing location, COF status and final pricing.
+                    This {vehicleNoun} may be suitable for businesses needing {useCase} Contact our team to confirm current availability, viewing location, COF status and final pricing.
                   </p>
 
                   {/* Stored description (workshop/unique text) */}

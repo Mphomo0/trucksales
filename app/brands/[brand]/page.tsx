@@ -13,6 +13,7 @@ import ListingPrice, { listingPriceSelect } from '@/components/shared/ListingPri
 import RelatedGuides from '@/components/sections/shared/RelatedGuides'
 import { BRAND_ROUTES } from '@/lib/brands'
 import { getBrandPage } from '@/lib/brand-pages'
+import { parseInlineLinks } from '@/lib/inline-links'
 import {
   brandMetaDescription,
   buildModelGuide,
@@ -221,7 +222,31 @@ export default async function BrandPage({ params }: Props) {
               </h2>
               <div className="text-lg text-gray-600 space-y-4">
                 {brand.about.map((paragraph) => (
-                  <p key={paragraph}>{paragraph}</p>
+                  <p key={paragraph}>
+                    {parseInlineLinks(paragraph).map((segment, i) =>
+                      segment.type === 'link' && !segment.external ? (
+                        <Link
+                          key={i}
+                          href={segment.href}
+                          className="text-amber-600 hover:underline"
+                        >
+                          {segment.text}
+                        </Link>
+                      ) : segment.type === 'link' ? (
+                        <a
+                          key={i}
+                          href={segment.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-amber-600 hover:underline"
+                        >
+                          {segment.text}
+                        </a>
+                      ) : (
+                        segment.text
+                      )
+                    )}
+                  </p>
                 ))}
               </div>
             </div>
