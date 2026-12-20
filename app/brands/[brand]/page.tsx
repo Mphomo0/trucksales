@@ -224,7 +224,15 @@ export default async function BrandPage({ params }: Props) {
                 {brand.about.map((paragraph) => (
                   <p key={paragraph}>
                     {parseInlineLinks(paragraph).map((segment, i) =>
-                      segment.type === 'link' ? (
+                      segment.type === 'link' && !segment.external ? (
+                        <Link
+                          key={i}
+                          href={segment.href}
+                          className="text-amber-600 hover:underline"
+                        >
+                          {segment.text}
+                        </Link>
+                      ) : segment.type === 'link' ? (
                         <a
                           key={i}
                           href={segment.href}
